@@ -20,7 +20,6 @@ export function FestivalPhotos() {
                     : "(max-width: 980px) 100vw, 42vw"
             }
           />
-          <figcaption>{photo.caption}</figcaption>
         </figure>
       ))}
     </div>

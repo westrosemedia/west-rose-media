@@ -24,8 +24,8 @@ export function HeroVideo() {
         loop
         playsInline
         preload="metadata"
+        aria-label="Okotoks Pride 2026 festival video"
       />
-      <p>Okotoks Pride 2026 hero video. Sound stays off until you turn it on.</p>
     </figure>
   );
 }

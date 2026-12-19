@@ -40,7 +40,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1373,
     alt: "Seven people from Okotoks Pride posing under a tent in front of a rainbow-striped wall, wearing lanyards and smiling.",
-    caption: "The team",
     crop: "wide",
   },
   {
@@ -48,7 +47,6 @@ export const festivalPhotos = [
     width: 554,
     height: 926,
     alt: "Performers on an outdoor stage at an Okotoks Pride festival, with a crowd sitting on the grass and a trans pride flag beside the stage.",
-    caption: "On stage",
     crop: "third",
   },
   {
@@ -56,7 +54,6 @@ export const festivalPhotos = [
     width: 542,
     height: 864,
     alt: "Aerial view of an Okotoks Pride festival lawn, with people sitting in small groups, an orange canopy, a white tent, and a small stage.",
-    caption: "On the lawn",
     crop: "third",
   },
   {
@@ -64,7 +61,6 @@ export const festivalPhotos = [
     width: 570,
     height: 1010,
     alt: "Aerial view of Okotoks Pride market tents along a paved walk, with a lawn gathering on the grass behind them.",
-    caption: "Market tents",
     crop: "third",
   },
   {
@@ -72,7 +68,6 @@ export const festivalPhotos = [
     width: 1067,
     height: 1600,
     alt: "A performer in a blue top hat, white shirt, and suspenders making a giant soap bubble for children at an Okotoks Pride festival.",
-    caption: "Bubbles",
     crop: "minor",
   },
   {
@@ -80,7 +75,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1067,
     alt: "A performer on red stilts with arms spread, wearing large rainbow butterfly wings at an Okotoks Pride festival.",
-    caption: "Butterfly wings",
     crop: "major",
   },
   {
@@ -88,7 +82,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1067,
     alt: "Two performers in silver sequined outfits with mirrored disco-ball heads, holding a boombox beside a flower arch.",
-    caption: "Disco heads",
     crop: "major",
   },
   {
@@ -96,7 +89,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1067,
     alt: "A performer in a white suit and white sunglasses dancing above a crowd at an Okotoks Pride festival.",
-    caption: "In white",
     crop: "minor",
   },
   {
@@ -104,7 +96,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1066,
     alt: "A group of people posing together at an Okotoks Pride festival in front of a black backdrop and a flower arch.",
-    caption: "Group photo",
     crop: "major",
   },
   {
@@ -112,7 +103,6 @@ export const festivalPhotos = [
     width: 1600,
     height: 1067,
     alt: "A performer in a long grey fur coat kneeling on an outdoor stage, with a rainbow brick wall and pride flags behind them.",
-    caption: "Fur on stage",
     crop: "minor",
   },
 ] as const;
