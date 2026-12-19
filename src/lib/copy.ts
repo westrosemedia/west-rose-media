@@ -12,6 +12,8 @@ export const org = {
     "https://www.rcaanc-cirnac.gc.ca/eng/1524494530110/1557511412801",
 };
 
+export const craftNightPlace =
+  "McMan Youth, Family & Community Services Association";
 export const craftNightLocation = "72 N Railway St, Okotoks, AB T1S 1J2";
 
 export const nav = [
@@ -126,7 +128,7 @@ export const pastEvents = [
     title: "Be Gay Do Crafts",
     kicker: "Pride Edition",
     when: "June 10, 2026, 7:00 pm",
-    where: "72 N Railway St, Okotoks, AB T1S 1J2",
+    where: "McMan Youth, Family & Community Services Association, 72 N Railway St, Okotoks, AB T1S 1J2",
     paragraphs: [
       "The Pride Edition of the monthly craft night brought people together to make, sit, and spend the evening in community.",
       "Be Gay Do Crafts meets on the first Wednesday of every month from 7 PM to 9 PM.",
