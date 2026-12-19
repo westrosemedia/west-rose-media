@@ -17,7 +17,7 @@ export function HeroVideo() {
     <figure className="hero-film">
       <video
         ref={ref}
-        src="/__cursor/assets/pride-2026-hero.mp4"
+        src="/media/pride-2026-hero.mp4"
         controls
         autoPlay
         muted
