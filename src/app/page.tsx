@@ -62,10 +62,6 @@ export default function HomePage() {
               </dd>
             </div>
             <div>
-              <dt>Corporate access number</dt>
-              <dd>{org.corporateAccessNumber}</dd>
-            </div>
-            <div>
               <dt>Volunteer</dt>
               <dd>
                 <a href={org.volunteerUrl} target="_blank" rel="noreferrer">

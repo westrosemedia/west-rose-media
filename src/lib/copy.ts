@@ -2,7 +2,6 @@ export const org = {
   publicName: "Okotoks Pride",
   legalName: "Okotoks Pride Collective Ltd.",
   email: "admin@okotokspride.ca",
-  corporateAccessNumber: "5128382131",
   instagramUrl: "https://instagram.com/Okotoks.pride",
   facebookUrl: "https://www.facebook.com/share/18tj9d21bx/?mibextid=wwXIfr",
   volunteerUrl:

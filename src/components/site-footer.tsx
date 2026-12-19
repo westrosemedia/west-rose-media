@@ -14,11 +14,7 @@ export function SiteFooter() {
             width={1200}
             height={492}
           />
-          <p>
-            {org.legalName}
-            <br />
-            Corporate access number {org.corporateAccessNumber}
-          </p>
+          <p>{org.legalName}</p>
           <p className="fine">
             <a href={`mailto:${org.email}`}>{org.email}</a>
           </p>

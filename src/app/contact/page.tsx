@@ -28,10 +28,6 @@ export default function ContactPage() {
             </dd>
           </div>
           <div>
-            <dt>Corporate access number</dt>
-            <dd>{org.corporateAccessNumber}</dd>
-          </div>
-          <div>
             <dt>Organization</dt>
             <dd>{org.legalName}</dd>
           </div>
